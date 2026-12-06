@@ -655,3 +655,194 @@ body.article-page {
         justify-content: center;
     }
 }
+
+/* ==========================================================
+   沿水閱讀雙欄版型與目錄側欄 (溪水流年專題樣式)
+   ========================================================== */
+.tag-text-plain {
+    font-size: 0.92rem;
+    font-weight: 500;
+    color: var(--teal-subtitle);
+    letter-spacing: 0.5px;
+}
+
+.article-body-with-toc {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 210px;
+    gap: 3rem;
+    align-items: start;
+}
+
+.article-main-flow {
+    min-width: 0;
+}
+
+.article-main-flow .article-intro-block {
+    margin-bottom: 2rem;
+}
+
+.article-main-flow .intro-lead-full {
+    margin-bottom: 0;
+}
+
+.section-subheading {
+    font-family: "PingFang TC", "Source Han Serif TC", "Microsoft JhengHei", serif;
+    font-size: 1.24rem;
+    font-weight: 700;
+    color: var(--navy-title);
+    margin: 1.65rem 0 0.55rem;
+    letter-spacing: 0.4px;
+}
+
+.section-divider {
+    border: none;
+    border-top: 1px solid #e6eef5;
+    margin: 2.5rem 0;
+}
+
+.article-main-flow .article-section {
+    margin-bottom: 0;
+    scroll-margin-top: 84px;
+    content-visibility: visible;
+}
+
+.article-main-flow .photo-grid-2col + .photo-grid-2col {
+    margin-top: 1.25rem;
+}
+
+.photo-card img.pos-mid {
+    object-position: center 45%;
+}
+
+.photo-card img.pos-low {
+    object-position: center 62%;
+}
+
+.article-closing-callout.bordered {
+    margin: 3rem 0 1.5rem;
+    padding: 2.2rem 1rem;
+    border-top: 1px solid #dce8f2;
+    border-bottom: 1px solid #dce8f2;
+}
+
+.article-closing-callout.bordered .closing-quote-text {
+    color: var(--teal-subtitle);
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+/* 右側目錄側欄：沿水閱讀 */
+.article-toc-sidebar {
+    position: sticky;
+    top: 90px;
+    border-left: 1px solid #dce8f2;
+    padding: 0.25rem 0 0.25rem 1.4rem;
+}
+
+.toc-heading {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 1.1rem;
+    letter-spacing: 0.5px;
+}
+
+.toc-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.toc-link {
+    display: flex;
+    flex-direction: column;
+    gap: 0.12rem;
+    text-decoration: none;
+    color: var(--navy-title);
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.toc-link:hover,
+.toc-link.active {
+    color: #0284c7;
+}
+
+.toc-link:hover {
+    transform: translateX(2px);
+}
+
+.toc-num {
+    font-size: 0.78rem;
+    color: #64748b;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+.toc-link.active .toc-num {
+    color: #0284c7;
+}
+
+.toc-label {
+    font-size: 0.94rem;
+    font-weight: 500;
+    line-height: 1.45;
+}
+
+.toc-link.active .toc-label {
+    font-weight: 700;
+}
+
+.toc-back-top {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    background: none;
+    border: none;
+    padding: 0.35rem 0 0;
+    color: #475569;
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.toc-back-top:hover {
+    color: #0284c7;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 900px) {
+    .article-body-with-toc {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .article-toc-sidebar {
+        position: static;
+        order: -1;
+        border-left: none;
+        border: 1px solid #dce8f2;
+        border-radius: 12px;
+        background: #f8fbfd;
+        padding: 1rem 1.2rem;
+    }
+
+    .toc-heading {
+        margin-bottom: 0.75rem;
+    }
+
+    .toc-list {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 0.65rem 1.25rem;
+        margin-bottom: 0.75rem;
+    }
+
+    .toc-link {
+        flex-direction: row;
+        align-items: baseline;
+        gap: 0.4rem;
+    }
+}

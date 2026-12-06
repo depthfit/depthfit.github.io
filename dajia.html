@@ -117,41 +117,26 @@
             <!-- Article Cards Grid -->
             <section class="articles-section">
                 <div class="article-grid">
-                    <!-- 01 大甲溪文章 -->
-                    <article class="article-card" data-filter-tag="water" data-order="1">
-                        <a href="#story-dajia" class="article-card-link" data-story-id="dajia" aria-label="大甲溪孕育山林、聚落與水文化，流淌著中臺灣的人文故事。">
-                            <img src="assets/v2/article_dajia.webp" alt="大甲溪孕育山林、聚落與水文化，流淌著中臺灣的人文故事。" class="article-card-img" loading="eager" decoding="async" width="800" height="664">
+                    <!-- 01 溪水流年：走讀大甲溪畔的人文記憶 -->
+                    <article class="article-card" data-filter-tag="walk" data-order="1">
+                        <a href="article-xishui.html" class="article-card-link" aria-label="溪水流年：走讀大甲溪畔的人文記憶——從葫蘆墩圳水岸花都、北湳里角潭福德祠到大甲溪花樑鋼橋。">
+                            <div class="card-media">
+                                <img src="assets/v2/dajia/xishui_hero_banner.webp" alt="溪水流年：走讀大甲溪畔的人文記憶" class="card-media-img" loading="eager" decoding="async" width="1671" height="941">
+                                <span class="card-order-badge">01</span>
+                            </div>
+                            <div class="card-body">
+                                <span class="card-tag">大甲溪 · 人文走讀</span>
+                                <h3 class="card-title">溪水流年：走讀大甲溪畔的人文記憶，尋訪葫蘆墩圳、水上土地公與花樑鋼橋</h3>
+                                <div class="card-footer">
+                                    <span class="card-read-more">開始閱讀 →</span>
+                                    <span class="card-date">臺中豐原</span>
+                                </div>
+                            </div>
                         </a>
                     </article>
                 </div>
             </section>
         </main>
-    </div>
-
-    <!-- Story Modal / Reader Dialog -->
-    <div id="story-modal-overlay" class="story-modal-overlay" role="dialog" aria-modal="true" aria-hidden="true">
-        <div class="story-modal-container">
-            <header class="story-modal-header">
-                <div class="story-modal-header-info">
-                    <span class="story-modal-badge" id="modal-badge">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-                        <span id="modal-badge-text">大甲溪流域 · 流域記憶</span>
-                    </span>
-                    <h2 class="story-modal-title" id="modal-title">大甲溪孕育山林、聚落與水文化，流淌著中臺灣的人文故事</h2>
-                </div>
-                <button class="story-modal-close" id="modal-close-btn" aria-label="關閉故事視窗">✕</button>
-            </header>
-
-            <div class="story-modal-body" id="modal-body-content">
-                <!-- Dynamically rendered story content -->
-            </div>
-        </div>
-    </div>
-
-    <!-- Lightbox for Image Zoom -->
-    <div id="story-lightbox" class="story-lightbox" role="dialog" aria-modal="true" aria-hidden="true">
-        <button class="story-lightbox-close" id="lightbox-close-btn" aria-label="關閉放大圖">✕</button>
-        <img src="" alt="" class="story-lightbox-img" id="lightbox-img">
     </div>
 
     <script src="script.js?v=6" defer></script>
